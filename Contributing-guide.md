@@ -2,11 +2,12 @@ This tutorial covers basic commands for cloning and running HwProj on a Linux/ma
 
 ### Install Ruby and Bundler
 
-Install Ruby with [ruby-install](https://github.com/postmodern/ruby-install), it's easier to work with than with RVM. We curretly use Ruby 2.2.3. [chruby](https://github.com/postmodern/chruby) switches Ruby versions automatically when `.ruby-version` file is present.
+If you're on Linux install Ruby 2.2.3 using RVM. If you're on Mac, [`ruby-install`](https://github.com/postmodern/ruby-install) may be preferred.
+[`chruby`](https://github.com/postmodern/chruby) switches Ruby versions automatically on `cd` when `.ruby-version` file is present in the directory.
 
 Run `gem install bundler`. Bundler is used to install all needed gems (Ruby libraries) for a project.
 
-Run `echo "gem: --no-document" >> ~/.gemrc` if you want to skip local documentation install which can speed up gems installation.
+Run `echo "gem: --no-document" >> ~/.gemrc` to disable docs install for faster gems installation.
 
 ### Project setup
 
@@ -32,7 +33,7 @@ rake db:migrate
 # launch a local server
 rails s
 
-# launch ruby console with loaded app
+# launch rails console with current database
 rails c
 ```
 
