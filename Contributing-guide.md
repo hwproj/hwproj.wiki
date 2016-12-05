@@ -2,7 +2,7 @@ This tutorial covers basic commands for cloning and running HwProj on a Linux/ma
 
 ### Install Ruby and Bundler
 
-If you're on Linux install Ruby 2.2.3 using RVM. If you're on Mac, [`ruby-install`](https://github.com/postmodern/ruby-install) may be preferred.
+If you're on Linux install Ruby 2.2.3 using [`RVM`](https://rvm.io). If you're on Mac, [`ruby-install`](https://github.com/postmodern/ruby-install) may be preferred.
 [`chruby`](https://github.com/postmodern/chruby) switches Ruby versions automatically on `cd` when `.ruby-version` file is present in the directory.
 
 Run `gem install bundler`. Bundler is used to install all needed gems (Ruby libraries) for a project.
