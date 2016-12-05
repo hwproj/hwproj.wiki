@@ -1,4 +1,4 @@
-This tutorial covers basic commands for cloning and running HwProj on a Linux/macOS machine. Windows environment may differ and is not covered here.
+This tutorial covers basic commands for cloning and running HwProj on a Linux/macOS machine. Windows environment may differ considerably and is not covered here.
 
 ### Install Ruby and Bundler
 
