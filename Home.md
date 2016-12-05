@@ -1,1 +1,1 @@
-Welcome to the hwproj wiki!
+* [Contributing guide](https://github.com/hwproj/hwproj/wiki/Contributing-guide)
