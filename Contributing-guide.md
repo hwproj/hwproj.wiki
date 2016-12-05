@@ -11,10 +11,10 @@ Run `echo "gem: --no-document" >> ~/.gemrc` to disable docs install for faster g
 
 ### Project setup
 
-Fork the [repo](github.com/auduchinok/hwproj) on GitHub.
+Fork the repo on GitHub.
 
 ```sh
-git clone git@github.com:auduchinok/hwproj.git
+git clone git@github.com:<your_username>/hwproj.git
 # and add a git remote for your fork
 
 # change the working directory to the project
